@@ -1,0 +1,4 @@
+:HL["/graphics-impresos/_next/static/chunks/0bawnaguob-fc.css","style"]
+:HL["/graphics-impresos/_next/static/media/dm_sans_latin_standard_normal-s.p.0jpou23nr9db3.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"TltvHX6C_sHuCInjXUw_7","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
